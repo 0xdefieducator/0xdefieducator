@@ -3,7 +3,7 @@
 Hi there 👋, I'm Jimmy
 
 I have an unusual path to programming. 
-I was studying Medicine, halfway to becoming a doctor, when a financial setback pushed me to teach myself investing. I soon discovered an edge in crypto markets. In the very early days of Decentralised Finance, I figured out a way to link pseudonymous wallets to public figures (youtubers, influencers, big twitter accounts) on the blockchain, think [ZachXBT](https://www.wired.com/story/meet-zachxbt-243-million-crypto-theft/) but for personal gain. That work led to a venture capital role, and shortly after, being headhunted by a major high-frequency trading firm and market maker. 
+I was studying Medicine, halfway to becoming a doctor, when a financial setback pushed me to teach myself investing. I soon discovered an edge in crypto. In the very early days of Decentralised Finance, I figured out a way to link pseudonymous wallets to public figures on the blockchain (youtubers, influencers, big twitter accounts etc.), think [ZachXBT](https://www.wired.com/story/meet-zachxbt-243-million-crypto-theft/) but for personal gain. That led to a venture capital role, and shortly after, being headhunted by a major high-frequency trading firm and market maker. 
 
 At the firm, I learned kdb+/q, python, SQL and Linux, and spent over 3 years working with market and blockchain data as a quantitative researcher and onchain analyst. Most of that professional code was covered by NDAs, so my older github activity is sparse. The projects here are work I can share publicly.
 
